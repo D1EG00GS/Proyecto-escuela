@@ -1,13 +1,14 @@
 # Proyecto-escuela
-Este sera mi proyecto de introduccion a la programacion I
 
-Diego Fernando Guevara Sanches 
+## Descripción del Proyecto y Objetivo
+Mi proyecto consiste en crear y diseñar una página web acerca de mi. El objetivo de esto es demostrar y poner a prueba mis habilidades de programacion, lo cual a su vez me ayudará a cumplir con las competencias de la asignatura.
 
-Mi proyecto consiste en crear y diseñar una pagina web acerca de mi, el objetivo de esto es demostrar 
-y poner a prueba mis habiliades que a su vez me ayudara a cumplir con las competencias de la asignatura.
+## Nombre del estudiante
+Diego Fernando Guevara Sanches
 
- qué archivos o carpetas contiene el repositorio
-De momento ninguno
- 
-- : cómo ejecutar o revisar el proyecto
-- Aun no esta hecho pero sera mediante un link de html que te abrira una pagina web
+## Contenido del Repositorio
+* `README.md`: Archivo con los detalles del proyecto.
+*(Nota: Conforme avance la materia agregare mas archivos)*
+
+## Cómo Ejecutar o Revisar el Proyecto
+Actualmente el proyecto se encuentra en etapa inicial. Una vez desarrollado se podrá acceder y visualizar mediante el archivo principal `index.html` abriendolo directamente en cualquier navegador web.
